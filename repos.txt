@@ -1,0 +1,14 @@
+https://raw.githubusercontent.com/Ottermandias/SeaOfStars/main/repo.json
+#ミラージュプリズム
+https://raw.githubusercontent.com/FFXIV-CombatReborn/CombatRebornRepo/main/pluginmaster.json
+#Rebornシリーズ
+https://love.puni.sh/ment.json
+#Artisan(生産系)やWrathCombo(戦闘系)などのシリーズ
+https://puni.sh/api/repository/erdelf
+#戦闘系に便利なツール(AutoDuty)
+https://raw.githubusercontent.com/NightmareXIV/MyDalamudPlugins/main/pluginmaster.json
+#Lifestream(テレポートに便利なツール)
+https://puni.sh/api/repository/ice
+#生産系に便利なツール
+https://raw.githubusercontent.com/OhKannaDuh/plugins/refs/heads/master/manifest.json
+#クレセントアイル(三月日島)に便利なツール
